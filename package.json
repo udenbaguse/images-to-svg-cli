@@ -1,0 +1,41 @@
+{
+  "name": "images-to-svg",
+  "version": "1.0.0",
+  "description": "CLI tool to convert PNG/JPG/JPEG bitmap images into optimized SVG.",
+  "type": "module",
+  "bin": {
+    "images-to-svg": "./bin/images-to-svg.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/udenbaguse/images-to-svg-cli.git"
+  },
+  "homepage": "https://github.com/udenbaguse/images-to-svg-cli#readme",
+  "bugs": {
+    "url": "https://github.com/udenbaguse/images-to-svg-cli/issues"
+  },
+  "scripts": {
+    "check": "node --check bin/images-to-svg.js"
+  },
+  "keywords": [
+    "cli",
+    "svg",
+    "image",
+    "converter",
+    "potrace",
+    "sharp",
+    "svgo"
+  ],
+  "author": "Muhamad Syamsudin A.K.A @udenbaguse",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "picocolors": "^1.1.1",
+    "potrace": "^2.1.8",
+    "sharp": "^0.34.2",
+    "svgo": "^3.3.2"
+  }
+}
